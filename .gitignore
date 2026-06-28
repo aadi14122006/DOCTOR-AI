@@ -1,0 +1,54 @@
+# Dependencies and package managers
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Python virtual environment and caches
+venv/
+.venv/
+env/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Next.js and frontend build directories
+.next/
+out/
+build/
+dist/
+coverage/
+
+# Local databases and development files
+*.db
+*.sqlite
+doctor_ai.db
+
+# OS files
+.DS_Store
+Thumbs.db
+*.pem
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# TypeScript build info
+*.tsbuildinfo
+next-env.d.ts
+
+# User-specific settings or IDE config
+.vscode/
+.idea/
